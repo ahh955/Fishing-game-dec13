@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pancing Senja — Sunset Angler</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #160f2e; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+          background: radial-gradient(120% 120% at 50% 30%, #2b1b4d 0%, #160f2e 70%); }
+  canvas { width: min(100vw, calc(100vh * 1.6)); height: auto; aspect-ratio: 1280 / 800;
+           box-shadow: 0 24px 80px rgba(0,0,0,.65); border-radius: 6px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script src="src/data.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
